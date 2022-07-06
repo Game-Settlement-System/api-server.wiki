@@ -30,11 +30,11 @@ Ex)
 
 ------------ 기본적으로 slack에 활성화가 되어있음 -------------
 
-+ issues = 공개 또는 종료된 문제
+- issues = 공개 또는 종료된 문제
 
 /github subscribe [github ID]/[Repository 명] issues
 
-pulls = 신규 또는 병합된 풀 리퀘스트 및 "검토 준비 완료" 로 표시된 풀 리퀘스트 초안
+- pulls = 신규 또는 병합된 풀 리퀘스트 및 "검토 준비 완료" 로 표시된 풀 리퀘스트 초안
 
 /github subscribe [github ID]/[Repository 명] pulls
 
