@@ -16,16 +16,14 @@ slack에 해당 채널에서 github관련 설정및 구가 관련하여 권한�
 
 + ### 알림 사용자 지정
 
-설정은 / 명령으로 시작(구성)됩니다.
++설정은 / 명령으로 시작(구성)됩니다.
 
 Ex) 
 
-활성화 =>
-'''
-/github subscribe [github ID]/[Repository 명] [명령어]
-'''
+활성화 => /github subscribe [github ID]/[Repository 명] [명령어]
+
 비활성화 =>
-''' /github unsubscribe [github ID]/[Repository 명] [명령어]'''
+/github unsubscribe [github ID]/[Repository 명] [명령어]
 
 @[명령어]
 
