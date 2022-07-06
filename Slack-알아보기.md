@@ -28,4 +28,4 @@ slack에 해당 채널에서 github관련 설정및 구가 관련하여 권한�
 ![image](https://user-images.githubusercontent.com/106130768/177451672-14d978ba-f41c-4c59-ab06-6623551ed0f2.png)
 
 
-책갈피 추가 완료!!
+책갈피 추가 완료!! (해당 책갈피 클릭시 링크로 이동됨!!)
