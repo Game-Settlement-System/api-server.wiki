@@ -72,6 +72,8 @@ discussions = 토론이 생성되거나 답변
 /github subscribe [github ID]/[Repository 명] discussions
 
 
+--------------------------------------------------------------
+
 **commits 분기필터
 
 commits:*  = 모든 브랜치에서 커밋 알림
