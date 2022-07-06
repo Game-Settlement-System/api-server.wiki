@@ -30,58 +30,58 @@ Ex)
 
 ------------ 기본적으로 slack에 활성화가 되어있음 -------------
 
-- issues = 공개 또는 종료된 문제
+  issues = 공개 또는 종료된 문제
 
-/github subscribe [github ID]/[Repository 명] issues
+  /github subscribe [github ID]/[Repository 명] issues
 
-- pulls = 신규 또는 병합된 풀 리퀘스트 및 "검토 준비 완료" 로 표시된 풀 리퀘스트 초안
+  pulls = 신규 또는 병합된 풀 리퀘스트 및 "검토 준비 완료" 로 표시된 풀 리퀘스트 초안
 
-/github subscribe [github ID]/[Repository 명] pulls
+  /github subscribe [github ID]/[Repository 명] pulls
 
-commits = 기본 브랜치에 대한 새로운 커밋(보통은 main)
+  commits = 기본 브랜치에 대한 새로운 커밋(보통은 main)
 
-/github subscribe [github ID]/[Repository 명] commits
+  /github subscribe [github ID]/[Repository 명] commits
 
-releases = 출판된 릴리스
+  releases = 출판된 릴리스
 
-/github subscribe [github ID]/[Repository 명] releases
+  /github subscribe [github ID]/[Repository 명] releases
 
-deployments = 배토 검토 알림 침 배포 상태 업데이트
+  deployments = 배토 검토 알림 침 배포 상태 업데이트
 
-/github subscribe [github ID]/[Repository 명] deployments
+  /github subscribe [github ID]/[Repository 명] deployments
 
 ------------ 기본적으로 slack에 활성화가 안되어있음 -------------
 
-reviews = 풀 리퀘스트 리뷰
+  reviews = 풀 리퀘스트 리뷰
 
-/github subscribe [github ID]/[Repository 명] reviews
+  /github subscribe [github ID]/[Repository 명] reviews
 
-comments = 이슈와 풀 리퀘스트에 대한 새로운 코멘트
+  comments = 이슈와 풀 리퀘스트에 대한 새로운 코멘트
 
-/github subscribe [github ID]/[Repository 명] comments
+  /github subscribe [github ID]/[Repository 명] comments
 
-branches = 생성 또는 삭제된 분기
+  branches = 생성 또는 삭제된 분기
 
-/github subscribe [github ID]/[Repository 명] branches
+  /github subscribe [github ID]/[Repository 명] branches
 
-+label:"your label" = 레이블을 기반으로 문제, 풀 요청 및 댓글을 필터링
+  +label:"your label" = 레이블을 기반으로 문제, 풀 요청 및 댓글을 필터링
 
-/github subscribe [github ID]/[Repository 명] +label:"your label"
+  /github subscribe [github ID]/[Repository 명] +label:"your label"
 
-discussions = 토론이 생성되거나 답변
+  discussions = 토론이 생성되거나 답변
 
-/github subscribe [github ID]/[Repository 명] discussions
+  /github subscribe [github ID]/[Repository 명] discussions
 
 
 --------------------------------------------------------------
 
-**commits 분기필터
++ commits 분기필터
 
-commits:*  = 모든 브랜치에서 커밋 알림
+  commits:*  = 모든 브랜치에서 커밋 알림
 
-commits:myBranch  = 특정 브랜치의 커밋 알림
+  commits:myBranch  = 특정 브랜치의 커밋 알림
 
-commits:users/*  = 브랜치 패턴의 커밋 알림
+  commits:users/*  = 브랜치 패턴의 커밋 알림
 
 
 
